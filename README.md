@@ -40,7 +40,7 @@ Berkas penting di `hasil/`:
 Data mentah **tidak disertakan** di repositori ini.
 
 1. **Dampak bencana.** Data direkap secara manual dari menu Infografis Bencana aplikasi BARATA milik BPBD Provinsi Jawa Barat (https://barata.jabarprov.go.id/front/info_grafis), dengan filter rentang tanggal 1 Januari–31 Desember setiap tahun, jenis bencana, dan kabupaten/kota. Hasil rekap berupa 18 berkas Excel (`banjir_2020.xlsx` … `tanah_longsor_2025.xlsx`), satu baris per kabupaten/kota, dengan kolom `kabupaten_kota`, `RUSAK BERAT`, `RUSAK SEDANG`, `RUSAK RINGAN`, `JIWA TERDAMPAK`, `MENINGGAL DUNIA`, `ORANG HILANG / DALAM PENCARIAN`, `MENGUNGSI`, `RUMAH IBADAH`, `FASILITAS PENDIDIKAN`, `LAHAN` (ha), `TERENDAM` (rumah), dan `FASILITAS KESEHATAN`. Kolom yang tidak tersedia pada suatu berkas diisi nol.
-2. **Batas wilayah.** `Jabar_By_Kab.geojson` dari https://github.com/hitamcoklat/Jawa-Barat-Geo-JSON. Berkas ini tidak disertakan karena repositori sumbernya tidak mencantumkan lisensi. Nilai luas dan keliling hasil perhitungan sudah ada di `hasil/data_kabkota_dan_klaster.csv`.
+2. **Batas wilayah.** `Jabar_By_Kab.geojson` dari https://github.com/hitamcoklat/Jawa-Barat-Geo-JSON.
 
 Untuk menjalankan ulang dari awal, letakkan ke-18 berkas Excel di **root** repositori dan berkas GeoJSON di `Jabar_GeoJSON_Files/Jabar_By_Kab.geojson`.
 
